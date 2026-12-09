@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-09T19:35:31Z",
+  "windowDays": 30,
+  "rainThresholds": {
+    "probabilityPct": 40,
+    "millimetres": 0.5
+  },
+  "overall": [
+    {
+      "sourceId": "open_meteo_ecmwf",
+      "displayName": "Open-Meteo (ECMWF)",
+      "accuracyPct": null,
+      "avgTempErrorC": null,
+      "rainHitRatePct": null,
+      "daysEvaluated": 0,
+      "lastEvaluatedDate": null,
+      "rank": null
+    },
+    {
+      "sourceId": "open_meteo_gfs",
+      "displayName": "Open-Meteo (GFS)",
+      "accuracyPct": null,
+      "avgTempErrorC": null,
+      "rainHitRatePct": null,
+      "daysEvaluated": 0,
+      "lastEvaluatedDate": null,
+      "rank": null
+    },
+    {
+      "sourceId": "met_norway",
+      "displayName": "MET Norway (Yr)",
+      "accuracyPct": null,
+      "avgTempErrorC": null,
+      "rainHitRatePct": null,
+      "daysEvaluated": 0,
+      "lastEvaluatedDate": null,
+      "rank": null
+    },
+    {
+      "sourceId": "weather_api",
+      "displayName": "WeatherAPI.com",
+      "accuracyPct": null,
+      "avgTempErrorC": null,
+      "rainHitRatePct": null,
+      "daysEvaluated": 0,
+      "lastEvaluatedDate": null,
+      "rank": null
+    }
+  ],
+  "locations": [
+    {
+      "id": "santa_rosa",
+      "name": "Santa Rosa",
+      "latitude": -36.6167,
+      "longitude": -64.2833,
+      "tracking": "STATION_REALTIME",
+      "lagDays": 1,
+      "stationId": "SAZR",
+      "sources": [
+        {
+          "sourceId": "open_meteo_ecmwf",
+          "displayName": "Open-Meteo (ECMWF)",
+          "accuracyPct": null,
+          "avgTempErrorC": null,
+          "rainHitRatePct": null,
+          "daysEvaluated": 0,
+          "lastEvaluatedDate": null,
+          "rank": null
+        },
+        {
+          "sourceId": "open_meteo_gfs",
+          "displayName": "Open-Meteo (GFS)",
+          "accuracyPct": null,
+          "avgTempErrorC": null,
+          "rainHitRatePct": null,
+          "daysEvaluated": 0,
+          "lastEvaluatedDate": null,
+          "rank": null
+        },
+        {
+          "sourceId": "met_norway",
+          "displayName": "MET Norway (Yr)",
+          "accuracyPct": null,
+          "avgTempErrorC": null,
+          "rainHitRatePct": null,
+          "daysEvaluated": 0,
+          "lastEvaluatedDate": null,
+          "rank": null
+        },
+        {
+          "sourceId": "weather_api",
+          "displayName": "WeatherAPI.com",
+          "accuracyPct": null,
+          "avgTempErrorC": null,
+          "rainHitRatePct": null,
+          "daysEvaluated": 0,
+          "lastEvaluatedDate": null,
+          "rank": null
+        }
+      ]
+    },
+    {
+      "id": "doblas",
+      "name": "Doblas",
+      "latitude": -37.15,
+      "longitude": -64.0167,
+      "tracking": "REANALYSIS_LAGGED",
+      "lagDays": 5,
+      "stationId": null,
+      "sources": [
+        {
+          "sourceId": "open_meteo_ecmwf",
+          "displayName": "Open-Meteo (ECMWF)",
+          "accuracyPct": null,
+          "avgTempErrorC": null,
+          "rainHitRatePct": null,
+          "daysEvaluated": 0,
+          "lastEvaluatedDate": null,
+          "rank": null
+        },
+        {
+          "sourceId": "open_meteo_gfs",
+          "displayName": "Open-Meteo (GFS)",
+          "accuracyPct": null,
+          "avgTempErrorC": null,
+          "rainHitRatePct": null,
+          "daysEvaluated": 0,
+          "lastEvaluatedDate": null,
+          "rank": null
+        },
+        {
+          "sourceId": "met_norway",
+          "displayName": "MET Norway (Yr)",
+          "accuracyPct": null,
+          "avgTempErrorC": null,
+          "rainHitRatePct": null,
+          "daysEvaluated": 0,
+          "lastEvaluatedDate": null,
+          "rank": null
+        },
+        {
+          "sourceId": "weather_api",
+          "displayName": "WeatherAPI.com",
+          "accuracyPct": null,
+          "avgTempErrorC": null,
+          "rainHitRatePct": null,
+          "daysEvaluated": 0,
+          "lastEvaluatedDate": null,
+          "rank": null
+        }
+      ]
+    },
+    {
+      "id": "macachin",
+      "name": "Macachín",
+      "latitude": -37.1333,
+      "longitude": -63.6667,
+      "tracking": "REANALYSIS_LAGGED",
+      "lagDays": 5,
+      "stationId": null,
+      "sources": [
+        {
+          "sourceId": "open_meteo_ecmwf",
+          "displayName": "Open-Meteo (ECMWF)",
+          "accuracyPct": null,
+          "avgTempErrorC": null,
+          "rainHitRatePct": null,
+          "daysEvaluated": 0,
+          "lastEvaluatedDate": null,
+          "rank": null
+        },
+        {
+          "sourceId": "open_meteo_gfs",
+          "displayName": "Open-Meteo (GFS)",
+          "accuracyPct": null,
+          "avgTempErrorC": null,
+          "rainHitRatePct": null,
+          "daysEvaluated": 0,
+          "lastEvaluatedDate": null,
+          "rank": null
+        },
+        {
+          "sourceId": "met_norway",
+          "displayName": "MET Norway (Yr)",
+          "accuracyPct": null,
+          "avgTempErrorC": null,
+          "rainHitRatePct": null,
+          "daysEvaluated": 0,
+          "lastEvaluatedDate": null,
+          "rank": null
+        },
+        {
+          "sourceId": "weather_api",
+          "displayName": "WeatherAPI.com",
+          "accuracyPct": null,
+          "avgTempErrorC": null,
+          "rainHitRatePct": null,
+          "daysEvaluated": 0,
+          "lastEvaluatedDate": null,
+          "rank": null
+        }
+      ]
+    }
+  ]
+}

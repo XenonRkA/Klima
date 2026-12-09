@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">Klima</string>
+    <string name="home_subtitle">La Pampa · 4 fuentes</string>
+    <string name="home_city_selector">Ciudad</string>
+    <string name="action_refresh">Actualizar</string>
+    <string name="refresh_cooldown">Esperá unos minutos antes de volver a actualizar.</string>
+    <string name="error_retry_hint">Tocá actualizar para reintentar.</string>
+
+    <string name="label_loading">Consultando las 4 fuentes…</string>
+    <string name="label_updated_at">Actualizado %1$s</string>
+    <string name="label_never_updated">Todavía sin datos</string>
+    <string name="label_max">Máx</string>
+    <string name="label_min">Mín</string>
+    <string name="label_rain">Lluvia</string>
+    <string name="label_wind">Viento</string>
+    <string name="label_sensation">Sensación</string>
+
+    <string name="status_live">En vivo</string>
+    <string name="status_cached">Guardado</string>
+    <string name="status_stale">Sin conexión</string>
+    <string name="status_error">Error</string>
+
+    <string name="error_missing_key">Falta configurar la clave gratuita de WeatherAPI.</string>
+    <string name="error_network">No hay conexión o la fuente no responde.</string>
+    <string name="error_server">La fuente devolvió un error.</string>
+    <string name="error_unknown">No se pudo obtener el pronóstico.</string>
+
+    <string name="weather_clear">Despejado</string>
+    <string name="weather_partly_cloudy">Parcialmente nublado</string>
+    <string name="weather_cloudy">Nublado</string>
+    <string name="weather_fog">Niebla</string>
+    <string name="weather_drizzle">Llovizna</string>
+    <string name="weather_rain">Lluvia</string>
+    <string name="weather_storm">Tormenta</string>
+    <string name="weather_windy">Ventoso</string>
+    <string name="weather_snow">Nieve</string>
+    <string name="weather_unknown">Sin datos</string>
+
+    <!-- Stage 2: consensus -->
+    <string name="consensus_title">Consenso de fuentes</string>
+    <string name="consensus_temperature_range">%1$s – %2$s</string>
+    <string name="consensus_average">promedio %1$s</string>
+    <string name="consensus_confidence_high">Confianza alta</string>
+    <string name="consensus_confidence_medium">Confianza media</string>
+    <string name="consensus_confidence_low">Confianza baja</string>
+    <string name="consensus_all_rain">Las %1$d fuentes coinciden: hay lluvia.</string>
+    <string name="consensus_all_dry">Las %1$d fuentes coinciden: sin lluvia.</string>
+    <string name="consensus_majority_rain">%1$d de %2$d fuentes prevén lluvia.</string>
+    <string name="consensus_majority_dry">%1$d de %2$d fuentes no prevén lluvia.</string>
+    <string name="consensus_rain_split">Discrepancia: %1$d prevén lluvia y %2$d no.</string>
+    <string name="consensus_partial_coverage">%1$d de %2$d fuentes con datos.</string>
+
+    <!-- Stage 2: 24 h chart -->
+    <string name="chart_title">Próximas 24 horas</string>
+    <string name="chart_subtitle">Temperatura por fuente. Tocá una fuente para ocultarla.</string>
+    <string name="chart_range">Rango %1$s – %2$s</string>
+    <string name="chart_empty">Sin datos horarios suficientes.</string>
+    <string name="chart_axis_now">Ahora</string>
+    <string name="chart_axis_hours">+%1$dh</string>
+
+    <!-- Stage 2: comparison matrix -->
+    <string name="matrix_title">Comparación directa</string>
+    <string name="matrix_metric">Métrica</string>
+    <string name="matrix_rain">Lluvia</string>
+    <string name="matrix_wind">Viento</string>
+    <string name="matrix_feels">Sensación</string>
+    <string name="matrix_max">Máx</string>
+    <string name="matrix_min">Mín</string>
+    <string name="matrix_rain_hint">Si una fuente no informa probabilidad, se muestra la precipitación en mm.</string>
+
+    <!-- Stage 2: daily comparison -->
+    <string name="daily_title">Próximos días</string>
+
+    <!-- Stage 2: UX polish -->
+    <string name="cached_banner">Mostrando datos guardados de las %1$s.</string>
+    <string name="cached_banner_unknown_time">Mostrando datos guardados.</string>
+    <string name="cached_banner_hint">Tocá actualizar para reintentar.</string>
+    <string name="location_sheet_title">Elegí una ciudad</string>
+    <string name="location_sheet_subtitle">Guardá tus favoritas con la estrella.</string>
+    <string name="action_favorite">Marcar como favorita</string>
+    <string name="action_unfavorite">Quitar de favoritas</string>
+    <string name="label_sources_title">Detalle por fuente</string>
+</resources>
