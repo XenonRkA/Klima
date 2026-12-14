@@ -1,0 +1,122 @@
+[
+  {
+    "sourceId": "open_meteo_ecmwf",
+    "locationId": "santa_rosa",
+    "targetDate": "2026-12-14",
+    "maxTempC": 25.3,
+    "minTempC": 14.2,
+    "rainProbabilityPct": 96,
+    "precipitationMm": 6.1,
+    "capturedAt": "2026-12-14T02:15:06Z"
+  },
+  {
+    "sourceId": "open_meteo_gfs",
+    "locationId": "santa_rosa",
+    "targetDate": "2026-12-14",
+    "maxTempC": 25.6,
+    "minTempC": 14.2,
+    "rainProbabilityPct": 100,
+    "precipitationMm": 12.6,
+    "capturedAt": "2026-12-14T02:15:06Z"
+  },
+  {
+    "sourceId": "met_norway",
+    "locationId": "santa_rosa",
+    "targetDate": "2026-12-14",
+    "maxTempC": 24.7,
+    "minTempC": 14.4,
+    "rainProbabilityPct": null,
+    "precipitationMm": 0.2,
+    "capturedAt": "2026-12-14T02:15:06Z"
+  },
+  {
+    "sourceId": "weather_api",
+    "locationId": "santa_rosa",
+    "targetDate": "2026-12-14",
+    "maxTempC": 25.0,
+    "minTempC": 14.4,
+    "rainProbabilityPct": 64,
+    "precipitationMm": 6.72,
+    "capturedAt": "2026-12-14T02:15:06Z"
+  },
+  {
+    "sourceId": "open_meteo_ecmwf",
+    "locationId": "doblas",
+    "targetDate": "2026-12-14",
+    "maxTempC": 24.9,
+    "minTempC": 14.0,
+    "rainProbabilityPct": 83,
+    "precipitationMm": 6.5,
+    "capturedAt": "2026-12-14T02:15:06Z"
+  },
+  {
+    "sourceId": "open_meteo_gfs",
+    "locationId": "doblas",
+    "targetDate": "2026-12-14",
+    "maxTempC": 24.9,
+    "minTempC": 14.8,
+    "rainProbabilityPct": 98,
+    "precipitationMm": 3.2,
+    "capturedAt": "2026-12-14T02:15:06Z"
+  },
+  {
+    "sourceId": "met_norway",
+    "locationId": "doblas",
+    "targetDate": "2026-12-14",
+    "maxTempC": 25.2,
+    "minTempC": 14.0,
+    "rainProbabilityPct": null,
+    "precipitationMm": 1.3,
+    "capturedAt": "2026-12-14T02:15:06Z"
+  },
+  {
+    "sourceId": "weather_api",
+    "locationId": "doblas",
+    "targetDate": "2026-12-14",
+    "maxTempC": 25.1,
+    "minTempC": 15.8,
+    "rainProbabilityPct": 66,
+    "precipitationMm": 4.77,
+    "capturedAt": "2026-12-14T02:15:06Z"
+  },
+  {
+    "sourceId": "open_meteo_ecmwf",
+    "locationId": "macachin",
+    "targetDate": "2026-12-14",
+    "maxTempC": 25.4,
+    "minTempC": 14.5,
+    "rainProbabilityPct": 84,
+    "precipitationMm": 8.3,
+    "capturedAt": "2026-12-14T02:15:06Z"
+  },
+  {
+    "sourceId": "open_meteo_gfs",
+    "locationId": "macachin",
+    "targetDate": "2026-12-14",
+    "maxTempC": 25.8,
+    "minTempC": 14.4,
+    "rainProbabilityPct": 98,
+    "precipitationMm": 9.9,
+    "capturedAt": "2026-12-14T02:15:06Z"
+  },
+  {
+    "sourceId": "met_norway",
+    "locationId": "macachin",
+    "targetDate": "2026-12-14",
+    "maxTempC": 25.5,
+    "minTempC": 14.4,
+    "rainProbabilityPct": null,
+    "precipitationMm": 4.1,
+    "capturedAt": "2026-12-14T02:15:06Z"
+  },
+  {
+    "sourceId": "weather_api",
+    "locationId": "macachin",
+    "targetDate": "2026-12-14",
+    "maxTempC": 25.1,
+    "minTempC": 15.8,
+    "rainProbabilityPct": 66,
+    "precipitationMm": 4.77,
+    "capturedAt": "2026-12-14T02:15:06Z"
+  }
+]
