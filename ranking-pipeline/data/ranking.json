@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T02:15:06Z",
+  "generatedAt": "2026-12-15T08:06:26Z",
   "windowDays": 30,
   "rainThresholds": {
     "probabilityPct": 40,
@@ -10,42 +10,42 @@
     {
       "sourceId": "open_meteo_ecmwf",
       "displayName": "Open-Meteo (ECMWF)",
-      "accuracyPct": null,
-      "avgTempErrorC": null,
-      "rainHitRatePct": null,
-      "daysEvaluated": 0,
-      "lastEvaluatedDate": null,
-      "rank": null
+      "accuracyPct": 85.4,
+      "avgTempErrorC": 1.95,
+      "rainHitRatePct": 100.0,
+      "daysEvaluated": 2,
+      "lastEvaluatedDate": "2026-12-10",
+      "rank": 2
     },
     {
       "sourceId": "open_meteo_gfs",
       "displayName": "Open-Meteo (GFS)",
-      "accuracyPct": null,
-      "avgTempErrorC": null,
-      "rainHitRatePct": null,
-      "daysEvaluated": 0,
-      "lastEvaluatedDate": null,
-      "rank": null
+      "accuracyPct": 74.5,
+      "avgTempErrorC": 3.4,
+      "rainHitRatePct": 100.0,
+      "daysEvaluated": 2,
+      "lastEvaluatedDate": "2026-12-10",
+      "rank": 4
     },
     {
       "sourceId": "met_norway",
       "displayName": "MET Norway (Yr)",
-      "accuracyPct": null,
-      "avgTempErrorC": null,
-      "rainHitRatePct": null,
-      "daysEvaluated": 0,
-      "lastEvaluatedDate": null,
-      "rank": null
+      "accuracyPct": 94.9,
+      "avgTempErrorC": 0.68,
+      "rainHitRatePct": 100.0,
+      "daysEvaluated": 2,
+      "lastEvaluatedDate": "2026-12-10",
+      "rank": 1
     },
     {
       "sourceId": "weather_api",
       "displayName": "WeatherAPI.com",
-      "accuracyPct": null,
-      "avgTempErrorC": null,
-      "rainHitRatePct": null,
-      "daysEvaluated": 0,
-      "lastEvaluatedDate": null,
-      "rank": null
+      "accuracyPct": 85.0,
+      "avgTempErrorC": 2.0,
+      "rainHitRatePct": 100.0,
+      "daysEvaluated": 2,
+      "lastEvaluatedDate": "2026-12-10",
+      "rank": 3
     }
   ],
   "locations": [
@@ -112,42 +112,42 @@
         {
           "sourceId": "open_meteo_ecmwf",
           "displayName": "Open-Meteo (ECMWF)",
-          "accuracyPct": null,
-          "avgTempErrorC": null,
-          "rainHitRatePct": null,
-          "daysEvaluated": 0,
-          "lastEvaluatedDate": null,
-          "rank": null
+          "accuracyPct": 84.6,
+          "avgTempErrorC": 2.05,
+          "rainHitRatePct": 100.0,
+          "daysEvaluated": 1,
+          "lastEvaluatedDate": "2026-12-10",
+          "rank": 3
         },
         {
           "sourceId": "open_meteo_gfs",
           "displayName": "Open-Meteo (GFS)",
-          "accuracyPct": null,
-          "avgTempErrorC": null,
-          "rainHitRatePct": null,
-          "daysEvaluated": 0,
-          "lastEvaluatedDate": null,
-          "rank": null
+          "accuracyPct": 75.6,
+          "avgTempErrorC": 3.25,
+          "rainHitRatePct": 100.0,
+          "daysEvaluated": 1,
+          "lastEvaluatedDate": "2026-12-10",
+          "rank": 4
         },
         {
           "sourceId": "met_norway",
           "displayName": "MET Norway (Yr)",
-          "accuracyPct": null,
-          "avgTempErrorC": null,
-          "rainHitRatePct": null,
-          "daysEvaluated": 0,
-          "lastEvaluatedDate": null,
-          "rank": null
+          "accuracyPct": 94.0,
+          "avgTempErrorC": 0.8,
+          "rainHitRatePct": 100.0,
+          "daysEvaluated": 1,
+          "lastEvaluatedDate": "2026-12-10",
+          "rank": 1
         },
         {
           "sourceId": "weather_api",
           "displayName": "WeatherAPI.com",
-          "accuracyPct": null,
-          "avgTempErrorC": null,
-          "rainHitRatePct": null,
-          "daysEvaluated": 0,
-          "lastEvaluatedDate": null,
-          "rank": null
+          "accuracyPct": 85.4,
+          "avgTempErrorC": 1.95,
+          "rainHitRatePct": 100.0,
+          "daysEvaluated": 1,
+          "lastEvaluatedDate": "2026-12-10",
+          "rank": 2
         }
       ]
     },
@@ -163,42 +163,42 @@
         {
           "sourceId": "open_meteo_ecmwf",
           "displayName": "Open-Meteo (ECMWF)",
-          "accuracyPct": null,
-          "avgTempErrorC": null,
-          "rainHitRatePct": null,
-          "daysEvaluated": 0,
-          "lastEvaluatedDate": null,
-          "rank": null
+          "accuracyPct": 86.1,
+          "avgTempErrorC": 1.85,
+          "rainHitRatePct": 100.0,
+          "daysEvaluated": 1,
+          "lastEvaluatedDate": "2026-12-10",
+          "rank": 2
         },
         {
           "sourceId": "open_meteo_gfs",
           "displayName": "Open-Meteo (GFS)",
-          "accuracyPct": null,
-          "avgTempErrorC": null,
-          "rainHitRatePct": null,
-          "daysEvaluated": 0,
-          "lastEvaluatedDate": null,
-          "rank": null
+          "accuracyPct": 73.4,
+          "avgTempErrorC": 3.55,
+          "rainHitRatePct": 100.0,
+          "daysEvaluated": 1,
+          "lastEvaluatedDate": "2026-12-10",
+          "rank": 4
         },
         {
           "sourceId": "met_norway",
           "displayName": "MET Norway (Yr)",
-          "accuracyPct": null,
-          "avgTempErrorC": null,
-          "rainHitRatePct": null,
-          "daysEvaluated": 0,
-          "lastEvaluatedDate": null,
-          "rank": null
+          "accuracyPct": 95.9,
+          "avgTempErrorC": 0.55,
+          "rainHitRatePct": 100.0,
+          "daysEvaluated": 1,
+          "lastEvaluatedDate": "2026-12-10",
+          "rank": 1
         },
         {
           "sourceId": "weather_api",
           "displayName": "WeatherAPI.com",
-          "accuracyPct": null,
-          "avgTempErrorC": null,
-          "rainHitRatePct": null,
-          "daysEvaluated": 0,
-          "lastEvaluatedDate": null,
-          "rank": null
+          "accuracyPct": 84.6,
+          "avgTempErrorC": 2.05,
+          "rainHitRatePct": 100.0,
+          "daysEvaluated": 1,
+          "lastEvaluatedDate": "2026-12-10",
+          "rank": 3
         }
       ]
     }
