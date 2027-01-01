@@ -1,0 +1,122 @@
+[
+  {
+    "sourceId": "open_meteo_ecmwf",
+    "locationId": "santa_rosa",
+    "targetDate": "2027-01-02",
+    "maxTempC": 31.2,
+    "minTempC": 19.3,
+    "rainProbabilityPct": 11,
+    "precipitationMm": 0.0,
+    "capturedAt": "2027-01-01T18:38:20Z"
+  },
+  {
+    "sourceId": "open_meteo_gfs",
+    "locationId": "santa_rosa",
+    "targetDate": "2027-01-02",
+    "maxTempC": 33.3,
+    "minTempC": 18.5,
+    "rainProbabilityPct": 3,
+    "precipitationMm": 0.0,
+    "capturedAt": "2027-01-01T18:38:20Z"
+  },
+  {
+    "sourceId": "met_norway",
+    "locationId": "santa_rosa",
+    "targetDate": "2027-01-02",
+    "maxTempC": 30.8,
+    "minTempC": 19.2,
+    "rainProbabilityPct": null,
+    "precipitationMm": 0.0,
+    "capturedAt": "2027-01-01T18:38:20Z"
+  },
+  {
+    "sourceId": "weather_api",
+    "locationId": "santa_rosa",
+    "targetDate": "2027-01-02",
+    "maxTempC": 31.6,
+    "minTempC": 19.0,
+    "rainProbabilityPct": 6,
+    "precipitationMm": 0.0,
+    "capturedAt": "2027-01-01T18:38:20Z"
+  },
+  {
+    "sourceId": "open_meteo_ecmwf",
+    "locationId": "doblas",
+    "targetDate": "2027-01-02",
+    "maxTempC": 30.6,
+    "minTempC": 18.3,
+    "rainProbabilityPct": 8,
+    "precipitationMm": 0.0,
+    "capturedAt": "2027-01-01T18:38:20Z"
+  },
+  {
+    "sourceId": "open_meteo_gfs",
+    "locationId": "doblas",
+    "targetDate": "2027-01-02",
+    "maxTempC": 33.7,
+    "minTempC": 18.2,
+    "rainProbabilityPct": 0,
+    "precipitationMm": 0.0,
+    "capturedAt": "2027-01-01T18:38:20Z"
+  },
+  {
+    "sourceId": "met_norway",
+    "locationId": "doblas",
+    "targetDate": "2027-01-02",
+    "maxTempC": 30.6,
+    "minTempC": 18.5,
+    "rainProbabilityPct": null,
+    "precipitationMm": 0.0,
+    "capturedAt": "2027-01-01T18:38:20Z"
+  },
+  {
+    "sourceId": "weather_api",
+    "locationId": "doblas",
+    "targetDate": "2027-01-02",
+    "maxTempC": 31.2,
+    "minTempC": 17.8,
+    "rainProbabilityPct": 5,
+    "precipitationMm": 0.0,
+    "capturedAt": "2027-01-01T18:38:20Z"
+  },
+  {
+    "sourceId": "open_meteo_ecmwf",
+    "locationId": "macachin",
+    "targetDate": "2027-01-02",
+    "maxTempC": 29.7,
+    "minTempC": 18.3,
+    "rainProbabilityPct": 3,
+    "precipitationMm": 0.0,
+    "capturedAt": "2027-01-01T18:38:20Z"
+  },
+  {
+    "sourceId": "open_meteo_gfs",
+    "locationId": "macachin",
+    "targetDate": "2027-01-02",
+    "maxTempC": 33.2,
+    "minTempC": 18.0,
+    "rainProbabilityPct": 0,
+    "precipitationMm": 0.0,
+    "capturedAt": "2027-01-01T18:38:20Z"
+  },
+  {
+    "sourceId": "met_norway",
+    "locationId": "macachin",
+    "targetDate": "2027-01-02",
+    "maxTempC": 30.0,
+    "minTempC": 18.4,
+    "rainProbabilityPct": null,
+    "precipitationMm": 0.0,
+    "capturedAt": "2027-01-01T18:38:20Z"
+  },
+  {
+    "sourceId": "weather_api",
+    "locationId": "macachin",
+    "targetDate": "2027-01-02",
+    "maxTempC": 31.2,
+    "minTempC": 17.8,
+    "rainProbabilityPct": 5,
+    "precipitationMm": 0.0,
+    "capturedAt": "2027-01-01T18:38:20Z"
+  }
+]
